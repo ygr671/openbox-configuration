@@ -217,32 +217,20 @@
   <keybind key="S-A-Down">
     <action name="SendToDesktop"><to>down</to><wrap>no</wrap></action>
   </keybind>
-  <keybind key="W-1">
+  <keybind key="W-F1">
     <action name="GoToDesktop"><to>1</to></action>
   </keybind>
-  <keybind key="W-2">
+  <keybind key="W-F2">
     <action name="GoToDesktop"><to>2</to></action>
   </keybind>
-  <keybind key="W-3">
+  <keybind key="W-F3">
     <action name="GoToDesktop"><to>3</to></action>
   </keybind>
-  <keybind key="W-4">
+  <keybind key="W-F4">
     <action name="GoToDesktop"><to>4</to></action>
   </keybind>
-  <keybind key="W-S-d">
-    <action name="ToggleShowDesktop"/>
-  </keybind>
-
-  <!-- Personnal keybindings -->
   <keybind key="W-d">
-    <action name="Execute">
-      <command>rofi -show drun</command>
-    </action>
-  </keybind>
-  <keybind key="W-Return">
-    <action name="Execute">
-      <command>alacritty</command>
-    </action>
+    <action name="ToggleShowDesktop"/>
   </keybind>
 
   <!-- Keybindings for windows -->
